@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./bridge.png">
   <source media="(prefers-color-scheme: light)" srcset="./bridge-light.png">
-  <img src="./bridge-light.png" width="100%" alt="Felipe Sabino · Principal engineer in Brazil">
+  <img src="./bridge-light.png" width="100%" alt="Felipe Sabino · Founder &amp; Engineer in Command · Brazil · I build working answers to “what if?”">
 </picture>
 
 <picture>
