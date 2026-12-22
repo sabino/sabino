@@ -4,10 +4,6 @@
   <img src="./bridge-light.png" width="100%" alt="Felipe Sabino · Principal engineer in Brazil">
 </picture>
 
-At **Sabino Software**, I build data platforms, AI tools, and software that talks to hardware.
-
-I named my machines after starships. Then I built them a bridge.
-
 <picture>
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/sabino/sabino/signal/llm-small-auto.svg">
   <img src="https://raw.githubusercontent.com/sabino/sabino/signal/llm-auto.svg" width="100%" alt="LLM Usage · Estimated lifetime tokens, peak day, longest task, streaks and daily activity.">
